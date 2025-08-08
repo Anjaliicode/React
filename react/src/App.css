@@ -1,0 +1,21 @@
+.container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.card{
+    margin:0 15px;
+    
+    padding: 0 15px;
+}
+.card-image{
+    border-radius: 40%;
+
+}
+.info-container{
+border:1px solid gray;
+background-color: azure;
+border-radius: 15px;
+padding:0 10px;
+
+}
